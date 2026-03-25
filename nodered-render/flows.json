@@ -1,0 +1,29 @@
+[
+    {
+        "id": "2a703c69e37b372d",
+        "type": "change",
+        "z": "1f5a20b29fe86f45",
+        "name": "",
+        "rules": [
+            {
+                "t": "set",
+                "p": "payload",
+                "pt": "msg",
+                "to": "light",
+                "tot": "flow"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 380,
+        "y": 360,
+        "wires": [
+            [
+                "3f5b1e8ee81fcd9e"
+            ]
+        ]
+    }
+]
